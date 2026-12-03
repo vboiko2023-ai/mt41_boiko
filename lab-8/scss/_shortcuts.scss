@@ -1,0 +1,49 @@
+@use 'variables' as *;
+
+#block-lpnushortcutstop4 {
+    .row {
+        display: flex;
+        flex-wrap: wrap;
+
+        a {
+            flex: 1 1 25%;
+            transition: color 0.3s ease;
+
+            @media (max-width: $bp-tablet) {
+                flex: 1 1 50%;
+            }
+
+            @media (max-width: $bp-mobile) {
+                flex: 1 1 100%;
+            }
+
+            &:hover {
+                color: $color-accent-blue;
+            }
+
+            div {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                height: 90px;
+                background: $color-primary-blue;
+                text-align: center;
+            }
+
+            &:nth-child(even) div {
+                background: $color-dark-blue;
+            }
+        }
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    svg {
+        width: 20px;
+        height: 16px;
+        margin-right: 6px;
+        color: $color-accent-blue;
+    }
+}
