@@ -2,6 +2,6 @@
 function checkType(value) {
     return typeof value;
 }
-console.log(checkType(10)); // "number"
-console.log(checkType("Hello")); // "string"
-console.log(checkType(null)); // "object"
+console.log(checkType(10)); 
+console.log(checkType("Hello")); 
+console.log(checkType(null)); 
